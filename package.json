@@ -1,0 +1,36 @@
+{
+  "name": "repdomworld",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "RepDomWorld — Santo Domingo 1:1 3D Open-World Three.js & TypeScript Engine",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint \"src/**/*.ts\""
+  },
+  "dependencies": {
+    "@dimforge/rapier3d-compat": "^0.21.0",
+    "earcut": "^3.0.2",
+    "n8ao": "^1.9.3",
+    "polygon-clipping": "^0.15.7",
+    "postprocessing": "^6.34.1",
+    "rbush": "^4.0.1",
+    "three": "0.160.0",
+    "three-mesh-bvh": "^0.7.8"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.0",
+    "@types/earcut": "^3.0.0",
+    "@types/node": "^26.6.12",
+    "@types/rbush": "^4.0.0",
+    "@types/three": "0.160.0",
+    "eslint": "^9.39.0",
+    "globals": "^16.0.0",
+    "typescript": "^5.8.0",
+    "typescript-eslint": "^8.48.0",
+    "vite": "^6.3.5"
+  }
+}

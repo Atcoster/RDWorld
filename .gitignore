@@ -1,0 +1,25 @@
+# Dependencies & build output
+node_modules/
+dist/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Raw backup files
+*.bak
+*.raw.bak.*
+
+# Environment & secrets
+.env
+.env.*
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
+
+# Internal audit notes & local AI agent config
+docs/SECURITY_AUDIT.md
+.agents/

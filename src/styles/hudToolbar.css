@@ -1,0 +1,116 @@
+/* --- Compact Context Control Hints --- */
+#hud-hints {
+  position: fixed;
+  left: calc(14px + var(--safe-left));
+  bottom: calc(14px + var(--safe-bottom));
+  padding: 7px 11px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+  max-width: min(560px, calc(100vw - 270px));
+  user-select: none;
+}
+
+.hint-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 12px;
+  color: var(--ink-secondary);
+  white-space: nowrap;
+}
+
+.kbd {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 20px;
+  height: 20px;
+  padding: 0 5px;
+  border-radius: 4px;
+  background: var(--surface-tile);
+  border: 1px solid var(--border-strong);
+  color: var(--ink-primary);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 1;
+}
+
+/* --- Top-Right Action Toolbar --- */
+#hud-toolbar {
+  position: fixed;
+  top: calc(14px + var(--safe-top));
+  right: calc(14px + var(--safe-right));
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  pointer-events: auto;
+  user-select: none;
+}
+
+.tool-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  height: 38px;
+  padding: 0 12px;
+  border-radius: var(--radius-sm);
+  background: rgba(14, 18, 24, 0.92);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  color: var(--ink-primary);
+  font-size: 12px;
+  font-weight: 550;
+  cursor: pointer;
+  transition: transform 150ms var(--ease-out), opacity 150ms var(--ease-out);
+}
+
+.tool-btn svg {
+  width: 15px;
+  height: 15px;
+  color: var(--ink-secondary);
+  flex-shrink: 0;
+}
+
+.tool-btn:hover {
+  background: var(--surface-tile-hover);
+  border-color: var(--border-strong);
+}
+
+.tool-btn:active {
+  transform: translateY(1px);
+}
+
+.tool-btn[aria-pressed="true"],
+.tool-btn[aria-expanded="true"] {
+  background: rgba(26, 23, 16, 0.94);
+  border-color: var(--accent-amber);
+  color: #f6d88e;
+}
+
+.tool-btn[aria-pressed="true"]:hover,
+.tool-btn[aria-expanded="true"]:hover {
+  background: rgba(34, 30, 20, 0.96);
+  border-color: #f6d88e;
+}
+
+.tool-btn[aria-pressed="true"] svg,
+.tool-btn[aria-expanded="true"] svg {
+  color: #f6d88e;
+}
+
+.tool-btn__key {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--ink-secondary);
+  padding: 1px 5px;
+  border-radius: 3px;
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.tool-btn[aria-pressed="true"] .tool-btn__key,
+.tool-btn[aria-expanded="true"] .tool-btn__key {
+  background: rgba(226, 182, 89, 0.22);
+  color: #f6d88e;
+}

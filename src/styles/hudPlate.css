@@ -1,0 +1,134 @@
+/* --- Main HUD Overlay Shell --- */
+#hud {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 10;
+}
+
+.hud-plate {
+  background: rgba(14, 18, 24, 0.92);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: var(--radius-md);
+  pointer-events: auto;
+}
+
+/* --- Top-Left Location Plate --- */
+#hud-location {
+  position: fixed;
+  top: calc(14px + var(--safe-top));
+  left: calc(14px + var(--safe-left));
+  width: min(352px, calc(100vw - 28px));
+  padding: 12px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  clip-path: polygon(0 0, calc(100% - 10px) 0, 100% 10px, 100% 100%, 0 100%);
+}
+
+.loc-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.loc-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent-amber);
+}
+
+.loc-kicker svg {
+  width: 13px;
+  height: 13px;
+}
+
+.loc-env-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: var(--surface-tile);
+  border: 1px solid var(--border-hairline);
+  font-size: 11px;
+  color: var(--ink-secondary);
+}
+
+.loc-env-chip svg {
+  width: 12px;
+  height: 12px;
+  color: var(--accent-amber);
+}
+
+.loc-neighborhood {
+  margin: 0;
+  font-size: 19px;
+  font-weight: 650;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+  color: var(--ink-primary);
+  user-select: text;
+}
+
+.loc-street-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  color: var(--ink-secondary);
+  min-width: 0;
+  user-select: text;
+}
+
+.loc-street-row svg {
+  width: 14px;
+  height: 14px;
+  color: var(--accent-teal);
+  flex-shrink: 0;
+}
+
+#hud-street {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.loc-coords-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding-top: 6px;
+  border-top: 1px solid rgba(216, 205, 184, 0.12);
+  font-size: 11px;
+  color: var(--ink-muted);
+  user-select: text;
+}
+
+.loc-mode-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 1px 7px;
+  border-radius: 4px;
+  font-size: 11px;
+  font-weight: 600;
+  font-family: var(--font-sans);
+  background: var(--accent-teal-dim);
+  color: var(--accent-teal);
+  border: 1px solid rgba(60, 174, 163, 0.35);
+  user-select: none;
+}
+
+.loc-mode-badge[data-mode="driving"] {
+  background: var(--accent-amber-dim);
+  color: var(--accent-amber);
+  border-color: rgba(226, 182, 89, 0.42);
+}

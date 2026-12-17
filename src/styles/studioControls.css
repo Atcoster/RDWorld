@@ -1,0 +1,132 @@
+.toggle-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 8px 10px;
+  border-radius: var(--radius-sm);
+  background: var(--surface-tile);
+  border: 1px solid var(--border-hairline);
+  font-size: 13px;
+  color: var(--ink-primary);
+}
+
+.switch-btn {
+  position: relative;
+  width: 40px;
+  height: 22px;
+  border-radius: 999px;
+  background: #28323a;
+  border: 1px solid var(--border-strong);
+  cursor: pointer;
+  padding: 0;
+  flex-shrink: 0;
+  transition: opacity 160ms var(--ease-out), transform 160ms var(--ease-out);
+}
+
+.switch-btn::after {
+  content: "";
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: var(--ink-primary);
+  transition: transform 160ms var(--ease-out);
+}
+
+.switch-btn[aria-checked="true"] {
+  background: var(--accent-amber);
+  border-color: var(--accent-amber);
+}
+
+.switch-btn[aria-checked="true"]::after {
+  background: #101417;
+  transform: translateX(18px);
+}
+
+.slider-group {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.slider-label-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 12px;
+  color: var(--ink-secondary);
+}
+
+.vehicle-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 6px;
+}
+
+.vehicle-actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.primary-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  height: 36px;
+  padding: 0 12px;
+  border-radius: var(--radius-sm);
+  background: var(--accent-amber);
+  border: 1px solid var(--accent-amber);
+  color: #101417;
+  font-size: 12px;
+  font-weight: 650;
+  cursor: pointer;
+  transition: opacity 140ms var(--ease-out), transform 140ms var(--ease-out);
+}
+
+.primary-btn:hover {
+  opacity: 0.92;
+}
+
+.primary-btn:active {
+  transform: translateY(1px);
+}
+
+.primary-btn svg,
+.secondary-btn svg {
+  width: 14px;
+  height: 14px;
+}
+
+.telemetry-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.tele-card {
+  padding: 8px 10px;
+  border-radius: var(--radius-sm);
+  background: var(--surface-tile);
+  border: 1px solid var(--border-hairline);
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  user-select: text;
+}
+
+.tele-card__label {
+  font-size: 11px;
+  color: var(--ink-muted);
+}
+
+.tele-card__val {
+  font-size: 15px;
+  font-weight: 650;
+  color: var(--ink-primary);
+}

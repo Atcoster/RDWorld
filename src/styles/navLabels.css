@@ -1,0 +1,82 @@
+/* --- 3D Navigation Labels Layer --- */
+#nav-labels {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: 4;
+}
+
+.nav-label {
+  position: absolute;
+  top: 0;
+  left: 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 9px 4px 7px;
+  background: rgba(11, 16, 24, 0.88);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  border-radius: 6px;
+  color: #f8fafc;
+  font-size: 12px;
+  font-weight: 500;
+  white-space: nowrap;
+  max-width: 240px;
+  pointer-events: auto;
+  cursor: pointer;
+  user-select: none;
+  will-change: transform, opacity;
+  transform-origin: center bottom;
+  transition: transform 160ms var(--ease-out), opacity 160ms var(--ease-out);
+}
+
+.nav-label:hover {
+  border-color: var(--border-accent);
+  background: rgba(16, 22, 32, 0.96);
+}
+
+.nav-label--landmark {
+  border-color: rgba(226, 182, 89, 0.52);
+  padding: 5px 10px 5px 8px;
+}
+
+.nav-label--landmark .nav-label__dot {
+  background: var(--accent-amber);
+}
+
+.nav-label--poi .nav-label__dot {
+  background: var(--accent-teal);
+}
+
+.nav-label__dot {
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.nav-label__icon {
+  width: 13px;
+  height: 13px;
+  flex-shrink: 0;
+  color: var(--accent-amber);
+}
+
+.nav-label--poi .nav-label__icon {
+  color: var(--accent-teal);
+}
+
+.nav-label__name {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.nav-label__dist {
+  color: #cbd5e1;
+  font-size: 11px;
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums lining-nums;
+  padding-left: 5px;
+  border-left: 1px solid rgba(255, 255, 255, 0.18);
+}

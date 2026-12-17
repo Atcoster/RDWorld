@@ -1,0 +1,184 @@
+/* --- Responsive Breakpoints --- */
+@media (max-width: 960px) {
+  .map-body {
+    grid-template-columns: 1fr;
+    grid-template-rows: 260px minmax(0, 1fr);
+  }
+  .map-canvas-pane {
+    border-right: none;
+    border-bottom: 1px solid var(--border-hairline);
+  }
+  .tool-btn__label {
+    display: none;
+  }
+  .tool-btn {
+    padding: 0 10px;
+  }
+}
+
+@media (max-width: 768px) {
+  #hud-location {
+    width: calc(100vw - 28px - var(--safe-left) - var(--safe-right));
+    max-width: 300px;
+    padding: 10px 12px;
+  }
+  .loc-neighborhood {
+    font-size: 16px;
+  }
+  #hud-hints {
+    display: none;
+  }
+  #hud-interact-prompt {
+    left: calc(14px + var(--safe-left));
+    bottom: calc(14px + var(--safe-bottom));
+    transform: none;
+    max-width: calc(100vw - 240px);
+    min-height: 44px;
+  }
+  #hud-interact-prompt:active {
+    transform: translateY(1px);
+  }
+  .minimap-frame {
+    width: 210px;
+    height: 210px;
+  }
+  #minimap {
+    width: 196px;
+    height: 196px;
+  }
+  .minimap-controls {
+    display: grid;
+    grid-template-columns: repeat(2, 44px);
+    gap: 4px;
+    top: 8px;
+    right: 8px;
+  }
+  .mm-ctrl-btn {
+    width: 44px;
+    height: 44px;
+    min-width: 44px;
+    min-height: 44px;
+  }
+  .minimap-wp-chip {
+    min-width: 44px;
+    min-height: 44px;
+    height: 44px;
+    max-width: 96px;
+    padding: 0 8px;
+  }
+  #map-search {
+    min-height: 44px;
+    height: 44px;
+  }
+  .range-input {
+    min-height: 44px;
+    height: 44px;
+    background: transparent;
+    -webkit-appearance: none;
+    appearance: none;
+  }
+  .range-input::-webkit-slider-runnable-track {
+    height: 6px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.16);
+  }
+  .range-input::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    background: var(--accent-amber);
+    border: 2px solid #101417;
+    margin-top: -8px;
+  }
+  .range-input::-moz-range-track {
+    height: 6px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.16);
+  }
+  .range-input::-moz-range-thumb {
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    background: var(--accent-amber);
+    border: 2px solid #101417;
+  }
+  .icon-close-btn,
+  .map-tool-btn,
+  .filter-pill,
+  .dest-go-btn,
+  .primary-btn,
+  .secondary-btn,
+  .seg-btn,
+  .err-retry-btn {
+    min-width: 44px;
+    min-height: 44px;
+  }
+  #btn-dismiss-err {
+    width: 44px !important;
+    height: 44px !important;
+    min-width: 44px;
+    min-height: 44px;
+  }
+  .switch-btn {
+    min-width: 48px;
+    width: 48px;
+    min-height: 44px;
+    height: 44px;
+    padding: 11px 4px;
+    border: none;
+    background: transparent;
+  }
+  .switch-btn::before {
+    content: "";
+    position: absolute;
+    left: 4px;
+    top: 11px;
+    width: 40px;
+    height: 22px;
+    border-radius: 999px;
+    background: #28323a;
+    border: 1px solid var(--border-strong);
+    transition: opacity 160ms var(--ease-out);
+  }
+  .switch-btn[aria-checked="true"]::before {
+    background: var(--accent-amber);
+    border-color: var(--accent-amber);
+  }
+  .switch-btn::after {
+    top: 14px;
+    left: 7px;
+    z-index: 1;
+  }
+  .map-canvas-legend {
+    display: none;
+  }
+  .map-waypoint-bar {
+    bottom: 42px;
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .tool-btn {
+    min-width: 44px;
+    min-height: 44px;
+    height: 44px;
+    justify-content: center;
+  }
+  .tool-btn__key {
+    display: none;
+  }
+  #studio-drawer {
+    top: calc(64px + var(--safe-top));
+    left: calc(10px + var(--safe-left));
+    right: calc(10px + var(--safe-right));
+    width: auto;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}

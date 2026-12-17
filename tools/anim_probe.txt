@@ -1,0 +1,55 @@
+paths: Counter({'translation': 15, 'rotation': 15, 'scale': 15})
+interp: Counter({'STEP': 35, 'LINEAR': 10})
+varying: Counter({False: 35, True: 10})
+rot varying nodes: [0, 3, 5, 6, 8, 9, 10, 11, 12, 13]
+rot times range: [(0.042, 1.042)]
+nodes15: ['Head', 'Neck', 'Forearm.L', 'Upper_Arm.L', 'Forearm.R', 'Upper_Arm.R', 'Chest', 'Spine', 'Foot.L', 'Shin.L', 'Thigh.L', 'Foot.R', 'Shin.R', 'Thigh.R', 'Hips']
+joints: [14, 7, 6, 1, 0, 3, 2, 5, 4, 10, 9, 8, 13, 12, 11]
+IBM: 6
+node translations: [(0, 'Head', [0, 0.09999990463256836, 0]), (1, 'Neck', [0, 0.28000009059906006, 0]), (2, 'Forearm.L', [1.489184775493868e-08, 0.3006657660007477, 1.536682225911079e-09]), (3, 'Upper_Arm.L', [0.23999999463558197, 0.24000000953674316, 0]), (4, 'Forearm.R', [-1.489184775493868e-08, 0.3006657660007477, 1.536682225911079e-09]), (5, 'Upper_Arm.R', [-0.23999999463558197, 0.24000000953674316, 0]), (6, 'Chest', [0, 0.09999990463256836, 0]), (7, 'Spine', [0, 0.1300000548362732, 0]), (8, 'Foot.L', [0, 0.42000001668930054, 0]), (9, 'Shin.L', [0, 0.4300000071525574, 0]), (10, 'Thigh.L', [0.10499999672174454, 0, 0]), (11, 'Foot.R', [0, 0.42000001668930054, 0]), (12, 'Shin.R', [0, 0.4300000071525574, 0]), (13, 'Thigh.R', [-0.10499999672174454, 0, 0]), (14, 'Hips', [0, 0.949999988079071, 0])]
+
+{'ci': 0, 'node': 14, 'path': 'translation', 'interp': 'STEP', 'n': 2, 't0': 0.042, 't1': 1.042, 'varying': False}
+{'ci': 1, 'node': 14, 'path': 'rotation', 'interp': 'STEP', 'n': 2, 't0': 0.042, 't1': 1.042, 'varying': False}
+{'ci': 2, 'node': 14, 'path': 'scale', 'interp': 'STEP', 'n': 2, 't0': 0.042, 't1': 1.042, 'varying': False}
+{'ci': 3, 'node': 7, 'path': 'translation', 'interp': 'STEP', 'n': 2, 't0': 0.042, 't1': 1.042, 'varying': False}
+{'ci': 4, 'node': 7, 'path': 'rotation', 'interp': 'STEP', 'n': 2, 't0': 0.042, 't1': 1.042, 'varying': False}
+{'ci': 5, 'node': 7, 'path': 'scale', 'interp': 'STEP', 'n': 2, 't0': 0.042, 't1': 1.042, 'varying': False}
+{'ci': 6, 'node': 6, 'path': 'translation', 'interp': 'STEP', 'n': 2, 't0': 0.042, 't1': 1.042, 'varying': False}
+{'ci': 7, 'node': 6, 'path': 'rotation', 'interp': 'LINEAR', 'n': 25, 't0': 0.042, 't1': 1.042, 'varying': True}
+{'ci': 8, 'node': 6, 'path': 'scale', 'interp': 'STEP', 'n': 2, 't0': 0.042, 't1': 1.042, 'varying': False}
+{'ci': 9, 'node': 1, 'path': 'translation', 'interp': 'STEP', 'n': 2, 't0': 0.042, 't1': 1.042, 'varying': False}
+{'ci': 10, 'node': 1, 'path': 'rotation', 'interp': 'STEP', 'n': 2, 't0': 0.042, 't1': 1.042, 'varying': False}
+{'ci': 11, 'node': 1, 'path': 'scale', 'interp': 'STEP', 'n': 2, 't0': 0.042, 't1': 1.042, 'varying': False}
+{'ci': 12, 'node': 0, 'path': 'translation', 'interp': 'STEP', 'n': 2, 't0': 0.042, 't1': 1.042, 'varying': False}
+{'ci': 13, 'node': 0, 'path': 'rotation', 'interp': 'LINEAR', 'n': 25, 't0': 0.042, 't1': 1.042, 'varying': True}
+{'ci': 14, 'node': 0, 'path': 'scale', 'interp': 'STEP', 'n': 2, 't0': 0.042, 't1': 1.042, 'varying': False}
+{'ci': 15, 'node': 3, 'path': 'translation', 'interp': 'STEP', 'n': 2, 't0': 0.042, 't1': 1.042, 'varying': False}
+{'ci': 16, 'node': 3, 'path': 'rotation', 'interp': 'LINEAR', 'n': 25, 't0': 0.042, 't1': 1.042, 'varying': True}
+{'ci': 17, 'node': 3, 'path': 'scale', 'interp': 'STEP', 'n': 2, 't0': 0.042, 't1': 1.042, 'varying': False}
+{'ci': 18, 'node': 2, 'path': 'translation', 'interp': 'STEP', 'n': 2, 't0': 0.042, 't1': 1.042, 'varying': False}
+{'ci': 19, 'node': 2, 'path': 'rotation', 'interp': 'STEP', 'n': 2, 't0': 0.042, 't1': 1.042, 'varying': False}
+{'ci': 20, 'node': 2, 'path': 'scale', 'interp': 'STEP', 'n': 2, 't0': 0.042, 't1': 1.042, 'varying': False}
+{'ci': 21, 'node': 5, 'path': 'translation', 'interp': 'STEP', 'n': 2, 't0': 0.042, 't1': 1.042, 'varying': False}
+{'ci': 22, 'node': 5, 'path': 'rotation', 'interp': 'LINEAR', 'n': 25, 't0': 0.042, 't1': 1.042, 'varying': True}
+{'ci': 23, 'node': 5, 'path': 'scale', 'interp': 'STEP', 'n': 2, 't0': 0.042, 't1': 1.042, 'varying': False}
+{'ci': 24, 'node': 4, 'path': 'translation', 'interp': 'STEP', 'n': 2, 't0': 0.042, 't1': 1.042, 'varying': False}
+{'ci': 25, 'node': 4, 'path': 'rotation', 'interp': 'STEP', 'n': 2, 't0': 0.042, 't1': 1.042, 'varying': False}
+{'ci': 26, 'node': 4, 'path': 'scale', 'interp': 'STEP', 'n': 2, 't0': 0.042, 't1': 1.042, 'varying': False}
+{'ci': 27, 'node': 10, 'path': 'translation', 'interp': 'STEP', 'n': 2, 't0': 0.042, 't1': 1.042, 'varying': False}
+{'ci': 28, 'node': 10, 'path': 'rotation', 'interp': 'LINEAR', 'n': 25, 't0': 0.042, 't1': 1.042, 'varying': True}
+{'ci': 29, 'node': 10, 'path': 'scale', 'interp': 'STEP', 'n': 2, 't0': 0.042, 't1': 1.042, 'varying': False}
+{'ci': 30, 'node': 9, 'path': 'translation', 'interp': 'STEP', 'n': 2, 't0': 0.042, 't1': 1.042, 'varying': False}
+{'ci': 31, 'node': 9, 'path': 'rotation', 'interp': 'LINEAR', 'n': 25, 't0': 0.042, 't1': 1.042, 'varying': True}
+{'ci': 32, 'node': 9, 'path': 'scale', 'interp': 'STEP', 'n': 2, 't0': 0.042, 't1': 1.042, 'varying': False}
+{'ci': 33, 'node': 8, 'path': 'translation', 'interp': 'STEP', 'n': 2, 't0': 0.042, 't1': 1.042, 'varying': False}
+{'ci': 34, 'node': 8, 'path': 'rotation', 'interp': 'LINEAR', 'n': 25, 't0': 0.042, 't1': 1.042, 'varying': True}
+{'ci': 35, 'node': 8, 'path': 'scale', 'interp': 'STEP', 'n': 2, 't0': 0.042, 't1': 1.042, 'varying': False}
+{'ci': 36, 'node': 13, 'path': 'translation', 'interp': 'STEP', 'n': 2, 't0': 0.042, 't1': 1.042, 'varying': False}
+{'ci': 37, 'node': 13, 'path': 'rotation', 'interp': 'LINEAR', 'n': 25, 't0': 0.042, 't1': 1.042, 'varying': True}
+{'ci': 38, 'node': 13, 'path': 'scale', 'interp': 'STEP', 'n': 2, 't0': 0.042, 't1': 1.042, 'varying': False}
+{'ci': 39, 'node': 12, 'path': 'translation', 'interp': 'STEP', 'n': 2, 't0': 0.042, 't1': 1.042, 'varying': False}
+{'ci': 40, 'node': 12, 'path': 'rotation', 'interp': 'LINEAR', 'n': 25, 't0': 0.042, 't1': 1.042, 'varying': True}
+{'ci': 41, 'node': 12, 'path': 'scale', 'interp': 'STEP', 'n': 2, 't0': 0.042, 't1': 1.042, 'varying': False}
+{'ci': 42, 'node': 11, 'path': 'translation', 'interp': 'STEP', 'n': 2, 't0': 0.042, 't1': 1.042, 'varying': False}
+{'ci': 43, 'node': 11, 'path': 'rotation', 'interp': 'LINEAR', 'n': 25, 't0': 0.042, 't1': 1.042, 'varying': True}
+{'ci': 44, 'node': 11, 'path': 'scale', 'interp': 'STEP', 'n': 2, 't0': 0.042, 't1': 1.042, 'varying': False}

@@ -1,0 +1,282 @@
+/* --- 3-Mode Selector Pill, Explore Rail & Guided Flight Bar --- */
+#hud-mode-bar {
+  position: fixed;
+  top: calc(14px + var(--safe-top));
+  left: 50%;
+  transform: translateX(-50%);
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  padding: 4px;
+  background: rgba(14, 18, 24, 0.94);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 999px;
+  pointer-events: auto;
+  user-select: none;
+  z-index: 12;
+  box-shadow: 0 10px 26px rgba(4, 8, 12, 0.42);
+}
+
+.mode-pill-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 32px;
+  padding: 0 13px;
+  border-radius: 999px;
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--ink-secondary);
+  font-size: 12.5px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: transform 150ms var(--ease-out), opacity 150ms var(--ease-out);
+}
+
+.mode-pill-btn svg {
+  width: 14px;
+  height: 14px;
+  flex-shrink: 0;
+}
+
+.mode-pill-btn:hover {
+  color: var(--ink-primary);
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.mode-pill-btn[aria-selected="true"],
+.mode-pill-btn[aria-pressed="true"] {
+  background: var(--accent-amber);
+  color: #101417;
+  border-color: #f6d88e;
+}
+
+.mode-pill-btn[aria-selected="true"] svg,
+.mode-pill-btn[aria-pressed="true"] svg {
+  color: #101417;
+}
+
+.tool-btn--compact {
+  padding: 0 10px;
+  min-width: 38px;
+  justify-content: center;
+}
+
+/* --- Explore 3D Right-Side Rail --- */
+#explore-rail {
+  position: fixed;
+  right: calc(14px + var(--safe-right));
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding: 5px;
+  background: rgba(14, 18, 24, 0.92);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-md);
+  pointer-events: auto;
+  user-select: none;
+  z-index: 12;
+}
+
+.exp-rail-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  border-radius: var(--radius-sm);
+  background: var(--surface-tile);
+  border: 1px solid var(--border-hairline);
+  color: var(--ink-secondary);
+  cursor: pointer;
+  transition: transform 140ms var(--ease-out), opacity 140ms var(--ease-out);
+}
+
+.exp-rail-btn:hover {
+  background: var(--surface-tile-hover);
+  border-color: var(--border-strong);
+  color: var(--ink-primary);
+}
+
+.exp-rail-btn:active {
+  transform: translateY(1px);
+}
+
+.exp-rail-btn svg {
+  width: 16px;
+  height: 16px;
+  pointer-events: none;
+}
+
+/* --- Guided Flight Cinematic Playback Bar --- */
+#flight-bar {
+  position: fixed;
+  left: 50%;
+  bottom: calc(16px + var(--safe-bottom));
+  transform: translateX(-50%);
+  width: min(600px, calc(100vw - 290px));
+  padding: 10px 14px;
+  background: rgba(14, 18, 24, 0.95);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-lg);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  pointer-events: auto;
+  user-select: none;
+  z-index: 18;
+  box-shadow: 0 16px 36px rgba(4, 8, 12, 0.55);
+}
+
+.flight-bar-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+  min-width: 0;
+}
+
+.flight-stop-info {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  min-width: 0;
+}
+
+.flight-stop-title {
+  font-family: var(--font-display);
+  font-size: 16px;
+  font-weight: 650;
+  color: var(--ink-primary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.flight-stop-sub {
+  font-size: 12px;
+  color: var(--ink-secondary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.flight-stop-counter {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--accent-amber);
+  flex-shrink: 0;
+}
+
+.flight-bar-controls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.flight-ctrl-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  padding: 0;
+  border-radius: var(--radius-sm);
+  background: var(--surface-tile);
+  border: 1px solid var(--border-hairline);
+  color: var(--ink-primary);
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: transform 140ms var(--ease-out), opacity 140ms var(--ease-out);
+}
+
+.flight-ctrl-btn:hover {
+  background: var(--surface-tile-hover);
+  border-color: var(--border-strong);
+}
+
+.flight-ctrl-btn--play {
+  background: var(--accent-amber);
+  border-color: #f6d88e;
+  color: #101417;
+}
+
+.flight-ctrl-btn--play:hover {
+  background: #f6d88e;
+  color: #101417;
+}
+
+.flight-ctrl-btn svg {
+  width: 15px;
+  height: 15px;
+}
+
+#flight-scrubber {
+  flex: 1 1 auto;
+  min-width: 80px;
+}
+
+.flight-time {
+  font-size: 11.5px;
+  color: var(--ink-secondary);
+  flex-shrink: 0;
+}
+
+.flight-end-btn {
+  height: 34px;
+  padding: 0 11px;
+  border-radius: var(--radius-sm);
+  background: rgba(224, 99, 89, 0.14);
+  border: 1px solid rgba(224, 99, 89, 0.42);
+  color: #f7b4ae;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.flight-end-btn:hover {
+  background: rgba(224, 99, 89, 0.24);
+}
+
+@media (max-width: 1420px) {
+  #hud-mode-bar {
+    top: calc(60px + var(--safe-top));
+    right: calc(14px + var(--safe-right));
+    left: auto;
+    transform: none;
+  }
+}
+
+@media (max-width: 768px) {
+  #hud-mode-bar {
+    top: calc(64px + var(--safe-top));
+    right: calc(10px + var(--safe-right));
+  }
+  .mode-pill-btn {
+    min-height: 44px;
+    padding: 0 10px;
+    font-size: 12px;
+  }
+  .exp-rail-btn,
+  .flight-ctrl-btn,
+  .flight-end-btn {
+    min-width: 44px;
+    min-height: 44px;
+  }
+  #flight-bar {
+    left: calc(10px + var(--safe-left));
+    right: calc(10px + var(--safe-right));
+    bottom: calc(12px + var(--safe-bottom));
+    transform: none;
+    width: auto;
+  }
+  #explore-rail {
+    right: calc(10px + var(--safe-right));
+    top: 44%;
+  }
+}

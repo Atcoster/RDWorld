@@ -1,0 +1,122 @@
+.dest-card:hover {
+  background: var(--surface-tile-hover);
+  border-color: var(--border-strong);
+}
+
+.dest-card__info {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 0;
+  flex: 1;
+  user-select: text;
+}
+
+.dest-card__top {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.dest-card__name {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--ink-primary);
+}
+
+.dest-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 1px 6px;
+  border-radius: 4px;
+  font-size: 11px;
+  font-weight: 600;
+  background: var(--accent-amber-dim);
+  color: var(--accent-amber);
+}
+
+.dest-badge--neighborhood {
+  background: var(--accent-teal-dim);
+  color: var(--accent-teal);
+}
+
+.dest-card__desc {
+  font-size: 12px;
+  color: var(--ink-secondary);
+  line-height: 1.35;
+}
+
+.dest-card__coords {
+  font-size: 11px;
+  color: var(--ink-muted);
+}
+
+.dest-go-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  height: 34px;
+  padding: 0 11px;
+  border-radius: var(--radius-sm);
+  background: var(--accent-amber);
+  border: 1px solid var(--accent-amber);
+  color: #101417;
+  font-size: 12px;
+  font-weight: 650;
+  cursor: pointer;
+  flex-shrink: 0;
+  align-self: center;
+  transition: opacity 140ms var(--ease-out), transform 140ms var(--ease-out);
+}
+
+.dest-go-btn:hover {
+  opacity: 0.92;
+}
+
+.dest-go-btn:active {
+  transform: translateY(1px);
+}
+
+.dest-go-btn svg {
+  width: 13px;
+  height: 13px;
+}
+
+.empty-state {
+  padding: 32px 16px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  color: var(--ink-secondary);
+}
+
+.empty-state svg {
+  width: 28px;
+  height: 28px;
+  color: var(--ink-muted);
+}
+
+.secondary-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  height: 34px;
+  padding: 0 12px;
+  border-radius: var(--radius-sm);
+  background: var(--surface-tile);
+  border: 1px solid var(--border-strong);
+  color: var(--ink-primary);
+  font-size: 12px;
+  font-weight: 550;
+  cursor: pointer;
+  transition: transform 140ms var(--ease-out), opacity 140ms var(--ease-out);
+}
+
+.secondary-btn:hover {
+  background: var(--surface-tile-hover);
+  border-color: var(--border-accent);
+}

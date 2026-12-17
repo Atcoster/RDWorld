@@ -1,0 +1,214 @@
+/* --- Walk Controls Dock & Sound Button Responsive Rules --- */
+@media (max-width: 1560px) {
+  #btn-sound .tool-btn__label {
+    display: none;
+  }
+  #btn-sound {
+    padding: 0 10px;
+    min-width: 38px;
+    justify-content: center;
+  }
+}
+
+#btn-sound[aria-pressed="true"] {
+  background: rgba(16, 32, 34, 0.94);
+  border-color: var(--accent-teal);
+  color: #7ee3d9;
+}
+
+#btn-sound[aria-pressed="true"] svg {
+  color: #7ee3d9;
+}
+
+#walk-controls-bar {
+  position: fixed;
+  right: calc(14px + var(--safe-right));
+  bottom: calc(268px + var(--safe-bottom));
+  width: 244px;
+  padding: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  z-index: 12;
+  user-select: none;
+  clip-path: polygon(8px 0, 100% 0, 100% calc(100% - 8px), calc(100% - 8px) 100%, 0 100%, 0 8px);
+}
+
+#walk-controls-bar.hidden {
+  display: none;
+}
+
+.walk-bar-toggles {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 5px;
+}
+
+.walk-toggle-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  height: 32px;
+  padding: 0 7px;
+  border-radius: var(--radius-sm);
+  background: var(--surface-tile);
+  border: 1px solid var(--border-hairline);
+  color: var(--ink-secondary);
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  min-width: 0;
+  transition: transform 140ms var(--ease-out), opacity 140ms var(--ease-out);
+}
+
+.walk-toggle-btn:hover {
+  background: var(--surface-tile-hover);
+  border-color: var(--border-strong);
+  color: var(--ink-primary);
+}
+
+.walk-toggle-btn:active {
+  transform: translateY(1px);
+}
+
+.walk-toggle-btn:focus-visible,
+.walk-speed-btn:focus-visible {
+  outline: 2px solid var(--accent-amber);
+  outline-offset: 2px;
+}
+
+.walk-toggle-btn svg {
+  width: 14px;
+  height: 14px;
+  flex-shrink: 0;
+}
+
+.walk-toggle-btn__key {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  padding: 0 4px;
+  border-radius: 3px;
+  background: rgba(255, 255, 255, 0.08);
+  color: var(--ink-secondary);
+}
+
+#btn-walk-fp[aria-pressed="true"] {
+  background: rgba(26, 23, 16, 0.96);
+  border-color: var(--accent-amber);
+  color: #f6d88e;
+}
+
+#btn-walk-fp[aria-pressed="true"] .walk-toggle-btn__key {
+  background: rgba(226, 182, 89, 0.24);
+  color: #f6d88e;
+}
+
+#btn-walk-assist[aria-pressed="true"] {
+  background: rgba(16, 32, 34, 0.96);
+  border-color: var(--accent-teal);
+  color: #7ee3d9;
+}
+
+.walk-speed-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 4px;
+}
+
+.walk-speed-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1px;
+  height: 38px;
+  padding: 2px 2px;
+  border-radius: var(--radius-sm);
+  background: var(--surface-tile);
+  border: 1px solid var(--border-hairline);
+  color: var(--ink-secondary);
+  cursor: pointer;
+  min-width: 0;
+  transition: transform 140ms var(--ease-out), opacity 140ms var(--ease-out);
+}
+
+.walk-speed-btn:hover {
+  background: var(--surface-tile-hover);
+  border-color: var(--border-strong);
+  color: var(--ink-primary);
+}
+
+.walk-speed-btn:active {
+  transform: translateY(1px);
+}
+
+.walk-speed-btn__key {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.walk-speed-btn__name {
+  font-size: 11px;
+  font-weight: 550;
+  line-height: 1.1;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 100%;
+}
+
+.walk-speed-btn[aria-pressed="true"] {
+  background: var(--accent-amber);
+  border-color: #f6d88e;
+  color: #101417;
+}
+
+.walk-speed-btn[data-boosted="true"] {
+  border-color: var(--accent-teal);
+  color: #7ee3d9;
+}
+
+.walk-bar-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  padding: 2px 2px 0;
+  font-size: 11px;
+  color: var(--ink-muted);
+}
+
+#walk-speed-readout {
+  color: var(--ink-primary);
+  font-weight: 600;
+}
+
+#walk-speed-readout[data-boosted="true"] {
+  color: #7ee3d9;
+}
+
+@media (max-width: 768px) {
+  #btn-sound {
+    min-width: 44px;
+    min-height: 44px;
+  }
+  #walk-controls-bar {
+    right: calc(10px + var(--safe-right));
+    bottom: calc(230px + var(--safe-bottom));
+    width: 210px;
+    padding: 6px;
+    gap: 5px;
+  }
+  .walk-toggle-btn,
+  .walk-speed-btn {
+    min-height: 44px;
+    height: 44px;
+  }
+  .walk-toggle-btn__key {
+    display: none;
+  }
+}
